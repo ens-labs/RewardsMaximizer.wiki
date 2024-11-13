@@ -1,19 +1,19 @@
-RewardsMaximizer wiki home page
+# RewardsMaximizer wiki home page
 
 insert description
 
-Table of Contents
-References 
-Glossary 
-Processes
- -
- -
- -
-Interfaces
- -
- -
- -
-Tasks
- -
- -
- -
+## Table of Contents
+### References 
+### Glossary 
+### Processes
+*  -
+*  -
+*  -
+### Interfaces
+*  -
+*  -
+*  -
+### Tasks
+*  -
+*  -
+*  -
