@@ -12,7 +12,12 @@ Purpose: Detail the user interface components and navigation to describe the str
 - Explain what is available users to view and edit personal information, preferences, and settings.
 
 # Digital Wallet Interface
-- Explain how users can view, add, and manage cards and rewards within their digital wallet.
+The Digital Wallet Interface provides users with a visually organized layout to view and manage their credit cards. Users can see all added cards with associated reward details and have the option to add new cards through an interactive form.
+
+### Key Features
+- **Card Display:** An organized grid view that shows each card's details, including the card type and associated reward information.
+- **Add Card Functionality:** A button that opens a form, allowing users to input and save new card information.
+- **Badge System:** Displays reward points for each card, color-coded for ease of identification.
 
 # Vendor Integration and Deals Page
 - Detail how to navigate and interact with vendor deals and promotions.
