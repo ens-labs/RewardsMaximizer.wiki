@@ -1,4 +1,4 @@
-**Authors:** Correy Xu
+**Authors:** Tori K. Crouthamel, Correy Xu
 
 
 * Horymski, C. (2024, April 24). What is the average number of credit cards?. Experian. https://www.experian.com/blogs/ask-experian/average-number-of-credit-cards-a-person-as/ 
