@@ -15,3 +15,5 @@
 * Rocket Money. (n.d.). Learning Center. Rocket Money. https://www.rocketmoney.com/learn 
 
 * Soucy, P. (2024, July 3). Best Credit Cards - June 2024. NerdWallet. https://www.nerdwallet.com/the-best-credit-cards
+
+* Team Platinum. (2024, November 7). Lab 1 - Rewards Maximizer. Retrieved from http://ens-labs.com/f24-Platinum-1/labs.html 
