@@ -12,7 +12,7 @@ Purpose: Document the overarching workflows and end-to-end processes of the Rewa
 - Outline how users can submit and retrieve crowdsourced data.
 
 # Rewards Recommendation Process
-– Explain how the recommendation algorithm functions and the data it requires.
+- Outline how the recommendation algorithm functions and the data it requires.
 
 # Anonymous Data Collection and Usage
 - Cover the data lifecycle from collection to storage and usage in analytics.
