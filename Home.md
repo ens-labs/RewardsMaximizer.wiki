@@ -10,11 +10,8 @@ Rewards Maximizer is a web application that allows you to maximize your credit c
 
 [Interfaces](https://github.com/ens-labs/RewardsMaximizer/wiki/Interfaces)
 
+[Tasks](https://github.com/ens-labs/RewardsMaximizer/wiki/Tasks)
+
 [Glossary](https://github.com/ens-labs/RewardsMaximizer/wiki/Glossary)
 
 [References](https://github.com/ens-labs/RewardsMaximizer/wiki/References)
-
-Tasks
-* insert 
-* insert 
-* insert 
