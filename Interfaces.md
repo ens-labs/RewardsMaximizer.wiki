@@ -1,4 +1,4 @@
-**Authors:** Tori K. Crouthamel
+**Authors:** Tori K. Crouthamel, Josh Annor
 
 Purpose: Detail the user interface components and navigation to describe the structure and layout of the app.
 
