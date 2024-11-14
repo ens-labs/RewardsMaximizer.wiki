@@ -1,0 +1,1 @@
+Purpose: Document the overarching workflows and end-to-end processes of the Rewards Maximizer app
