@@ -1,4 +1,4 @@
-**Authors:** Tori K. Crouthamel, Josh Annor
+**Authors:** Tori K. Crouthamel, Josh Annor, Daniel Del Rio
 
 Purpose: Detail the user interface components and navigation to describe the structure and layout of the app.
 
@@ -7,9 +7,11 @@ Purpose: Detail the user interface components and navigation to describe the str
 
 # Login/Registration
 - Include instructions and screenshots for user authentication and account management.
+- Include details on password resetting.
 
 # User Profile
 - Explain what is available users to view and edit personal information, preferences, and settings.
+- Provide steps needed to have a complete user profile.
 
 # Digital Wallet Interface
 The Digital Wallet Interface provides users with a visually organized layout to view and manage their credit cards. Users can see all added cards with associated reward details and have the option to add new cards through an interactive form.
