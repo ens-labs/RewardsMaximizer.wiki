@@ -10,8 +10,12 @@ Purpose: Detail the user interface components and navigation to describe the str
 - Include details on password resetting.
 
 # User Profile
-- Explain what is available users to view and edit personal information, preferences, and settings.
-- Provide steps needed to have a complete user profile.
+The user profile page allows the user to customize their profile image or update their information. It also displays any credit card reviews left by the user. 
+
+### Key Features
+- **Profile Image:** The user can customize their profile image from the user profile page. 
+- **Account Information:** From the profile page the user can update their username, email, and location.
+- **User Reviews:** All submitted credit card reviews will be displayed on the user profile page.  
 
 # Digital Wallet Interface
 The Digital Wallet Interface provides users with a visually organized layout to view and manage their credit cards. Users can see all added cards with associated reward details and have the option to add new cards through an interactive form.
