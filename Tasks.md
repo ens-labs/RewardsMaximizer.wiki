@@ -1,4 +1,4 @@
-**Authors:** Tori K. Crouthamel
+**Authors:** Tori K. Crouthamel, Daniel Del Río
 
 Purpose: Provide step-by-step instructions for specific tasks, each page dedicated to a particular feature or operation.
 
