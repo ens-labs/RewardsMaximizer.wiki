@@ -1,4 +1,4 @@
-**Authors:** Tori K. Crouthamel, Josh Annor, Daniel Del Rio
+**Authors:** Tori K. Crouthamel, Josh Annor, Daniel Del Rio, Brendan Hearrell
 
 Purpose: Detail the user interface components and navigation to describe the structure and layout of the app.
 
