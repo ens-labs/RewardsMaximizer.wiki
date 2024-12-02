@@ -11,6 +11,6 @@ Below is a user manual documenting how to use our product.
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Getting-Started)
 
-[Logging in]
+[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Logging-In)
 
 etc more pages
