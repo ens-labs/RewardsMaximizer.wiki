@@ -9,17 +9,17 @@ Below is a user manual documenting how to use our product.
 **Authors:** Correy Xu
 ## Table of Contents
 
-[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#glossary)
+[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
 
-[Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started)
+[Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#getting-started)
 
-[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in)
+[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#logging-in)
 
-[Edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#edit-your-wallet)
+[Edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet)
 
-[Search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#search-for-rewards)
+[Search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards)
 
-[Manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#manage-your-account)
+[Manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
 
 
@@ -67,7 +67,7 @@ If you receive the error: Email is already registered, you may already have an a
 
 If you receive the error: Passwords do not match, clear the password and confirm password fields and try again.
 
-5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in) process
+5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#logging-in) process
 
 
 
@@ -84,7 +84,7 @@ If you receive the error: Passwords do not match, clear the password and confirm
 
 If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
 
-4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#manage-your-account)
+4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
 ## Edit your wallet
 
