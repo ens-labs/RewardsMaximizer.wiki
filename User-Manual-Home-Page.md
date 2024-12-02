@@ -9,7 +9,7 @@ Below is a user manual documenting how to use our product.
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#glossary)
 
-[Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Getting-Started)
+[Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started)
 
 [Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Logging-In)
 
@@ -41,7 +41,7 @@ WebCrawler | A program that systematically   searches web pages for specific   i
 
 **Authors:** Correy Xu
 
-# Getting Started
+## Getting Started
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
 
