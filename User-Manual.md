@@ -1,4 +1,4 @@
-**Authors:** Correy Xu, Tori Crouthamel
+**Authors:** Correy Xu, Tori K. Crouthamel
 # Rewards Maximizer User Manual
 
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
@@ -104,21 +104,22 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 
 ![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
 
-Creating a New Card Entry
+**Creating a New Card Entry**
 
-    Adding a Card:
-        Click the “Add New Card” button at the top or bottom of the wallet interface.
-    Filling Out Card Details:
-        Enter the following information:
-            Card name.
-            Description (optional).
-            Any additional information like rewards type or annual fees.
-    Saving the Card:
-        Click “Save” or “Add” to store the card in your wallet.
-        The new card will appear in your wallet list immediately.
+1. Adding a Card:
+    * Click the “Add New Card” button at the top or bottom of the wallet interface.
+2. Filling Out Card Details:
+    * Enter the following information:
+        * Card name.
+        * Description of benefits(optional).
+        * Icon choice category
+        * Card color
+3. Saving the Card:
+    * Click “Add Card” to store the card in your wallet-The new card will appear in your wallet list immediately
+
 ![add_card](https://github.com/user-attachments/assets/23049c20-6b28-4288-b83f-ae9968af8c6d)
 
-Opening a Card
+**Opening a Card**
 
     Selecting a Card:
         In the Wallet list, click or tap on the card you wish to view.
