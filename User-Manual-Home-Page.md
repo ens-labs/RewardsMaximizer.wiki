@@ -9,7 +9,7 @@ Below is a user manual documenting how to use our product.
 
 [Glossary of Terms]
 
-[Getting Started]
+[Getting Started] (https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Getting-Started)
 
 [Logging in]
 
