@@ -7,13 +7,14 @@ Below is a user manual documenting how to use our product.
 
 ## Table of Contents
 
-[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Glossary)
+[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#glossary)
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Getting-Started)
 
 [Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Logging-In)
 
 etc more pages
+
 
 ### Glossary
 
