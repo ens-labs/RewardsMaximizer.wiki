@@ -87,6 +87,22 @@ If you receive the error: Username and password do not match, ensure that your u
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
 ## Edit your wallet
+
+The Wallet section of Rewards Maximizer helps users manage their credit cards and rewards programs efficiently. This guide explains how to use the Wallet section step by step.
+
+**Opening Your Wallet**
+
+1. Accessing the Wallet:
+* Navigate to the main menu or dashboard of the Rewards Maximizer app.
+* Click or tap on the "Wallet" option to open your digital wallet.
+
+2. What You’ll See:
+        A list of all the credit cards you have added to your wallet.
+        Each card entry displays:
+            The card name (e.g., “Platinum Rewards Visa”).
+            A brief description of the card (if available).
+            A rating summary based on user reviews.
+
 ![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
 ![add_card](https://github.com/user-attachments/assets/23049c20-6b28-4288-b83f-ae9968af8c6d)
 ![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
