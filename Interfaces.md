@@ -31,7 +31,7 @@ The Digital Wallet Interface provides users with a visually organized layout to 
 # Crowdsourced Data Page
 - Describe how to interact with crowdsourced submissions and feedback features.
 
-## Search Page
+# Search Page
 
 **Purpose:** Detail how users can search for cards, rewards, and deals across vendors and categories.
 
