@@ -5,6 +5,8 @@
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
 Below is a user manual documenting how to use our product. 
 
+**Authors:** Correy Xu
+
 ## Table of Contents
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#glossary)
@@ -15,12 +17,12 @@ Below is a user manual documenting how to use our product.
 
 etc more pages
 
+**Authors:** Correy Xu
 
 ## Glossary
 
-
 <html><body>
-<!--StartFragment--><p><strong>Authors:</strong> Correy Xu</p>
+
 
 Term | Definition
 -- | --
