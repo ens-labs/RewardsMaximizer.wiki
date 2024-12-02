@@ -80,4 +80,10 @@ If you receive the error: Passwords do not match, clear the password and confirm
 
 If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
 
-4. You will now be directed to the home page, where you can [search for rewards], [edit your wallet], or [manage your account]
+4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#manage-your-account)
+
+## Edit your wallet
+
+## Search for rewards
+
+## Manage your account
