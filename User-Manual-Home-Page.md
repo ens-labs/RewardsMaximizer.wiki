@@ -1,4 +1,4 @@
-Authors: Correy Xu
+**Authors:** Correy Xu
 
 # Rewards Maximizer User Manual
 
