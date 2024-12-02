@@ -15,7 +15,11 @@ Below is a user manual documenting how to use our product.
 
 [Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in)
 
-etc more pages
+[Edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#edit-your-wallet)
+
+[Search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#search-for-rewards)
+
+[Manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#manage-your-account)
 
 
 
