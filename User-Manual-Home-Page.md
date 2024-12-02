@@ -1,12 +1,12 @@
 **Authors:** Correy Xu
-
 # Rewards Maximizer User Manual
 
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
 Below is a user manual documenting how to use our product. 
 
-**Authors:** Correy Xu
 
+
+**Authors:** Correy Xu
 ## Table of Contents
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#glossary)
@@ -17,8 +17,9 @@ Below is a user manual documenting how to use our product.
 
 etc more pages
 
-**Authors:** Correy Xu
 
+
+**Authors:** Correy Xu
 ## Glossary
 
 <html><body>
@@ -41,8 +42,9 @@ WebCrawler | A program that systematically   searches web pages for specific   i
 </body>
 </html>
 
-**Authors:** Correy Xu
 
+
+**Authors:** Correy Xu
 ## Getting Started
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
@@ -63,8 +65,9 @@ If you receive the error: Passwords do not match, clear the password and confirm
 
 5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in) process
 
-**Authors:** Correy Xu
 
+
+**Authors:** Correy Xu
 ## Logging in
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
