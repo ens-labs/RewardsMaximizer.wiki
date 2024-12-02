@@ -11,7 +11,7 @@ Below is a user manual documenting how to use our product.
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started)
 
-[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started#logging-in)
+[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in)
 
 etc more pages
 
@@ -59,7 +59,7 @@ If you receive the error: Email is already registered, you may already have an a
 
 If you receive the error: Passwords do not match, clear the password and confirm password fields and try again.
 
-5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started#logging-in) process
+5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#logging-in) process
 
 **Authors:** Correy Xu
 
