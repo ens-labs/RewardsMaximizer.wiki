@@ -110,8 +110,8 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
     * Click the “Add New Card” button at the top or bottom of the wallet interface.
 2. Filling Out Card Details:
     * Enter the following information:
-        * Card name.
-        * Description of benefits(optional).
+        * Card name
+        * Description of benefits(optional)
         * Icon choice category
         * Card color
 3. Saving the Card:
@@ -121,30 +121,28 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 
 **Opening a Card**
 
-    Selecting a Card:
-        In the Wallet list, click or tap on the card you wish to view.
-    Card Information Page:
-        The app will display detailed information about the card, including:
-            Full description.
-            Current rewards points balance (if linked).
-            Rewards redemption options.
-            Terms and conditions (if available).
+1. Selecting a Card:
+    * In the Wallet list, click on the card you wish to view
+2. Card Information Page:
+    * The page will display detailed information about the card, including:
+        * Card name
+        * Description of benefits
+        * Icon category
+        * Card color
+        * 1-5 star rating
 
-Rating a Card (5-Star System)
+**Rating a Card (5-Star System)**
 
-    Accessing the Rating Option:
-        On the card details page, scroll to the "User Ratings" section.
-    Submitting Your Rating:
-        Use the star interface to select a rating from 1 to 5 stars, where:
-            1 star = Poor
-            5 stars = Excellent
-        Optionally, add a brief comment explaining your rating.
-    Saving Your Rating:
-        Click the “Submit Rating” button.
-        Your rating will contribute to the card’s overall user rating visible in the wallet.
+1. Accessing the Rating Option:
+    * On the card details page
+2. Submitting Your Rating:
+    * Use the star interface to select a rating from 1 to 5 stars, where:
+        * 1 star = Poor
+        * 5 stars = Excellent
+3. Saving Your Rating:
+    * When the star is selected the rating is saved-Your rating will contribute to the card’s overall user rating visible in the wallet and other card/reward recommendations
 
 ![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
-
 
 ## Search for rewards
 
