@@ -11,7 +11,7 @@ Below is a user manual documenting how to use our product.
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started)
 
-[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Logging-In)
+[Logging in](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Home-Page#getting-started#logging-in)
 
 etc more pages
 
@@ -60,3 +60,19 @@ If you receive the error: Email is already registered, you may already have an a
 If you receive the error: Passwords do not match, clear the password and confirm password fields and try again.
 
 5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual-Logging-In) process
+
+**Authors:** Correy Xu
+
+## Logging in
+
+1. Navigate to Rewards Maximizer URL in a browser of your choice.
+
+2. Click on the login button.
+
+![Image](Screenshots/Login.png)
+
+3. Enter your username and  password. Then click login.
+
+If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
+
+4. You will now be directed to the home page, where you can [search for rewards], [edit your wallet], or [manage your account]
