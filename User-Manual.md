@@ -88,9 +88,8 @@ If you receive the error: Username and password do not match, ensure that your u
 
 ## Edit your wallet
 ![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
-![add_
-![card_info](https://github.com/user-attachments/assets/6a57ea3c-9e57-4971-8310-48c60a6490ef)
-card](https://github.com/user-attachments/assets/5632146c-059e-4f4d-8c46-57bfc25d3567)
+![add_card](https://github.com/user-attachments/assets/23049c20-6b28-4288-b83f-ae9968af8c6d)
+![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
 
 
 ## Search for rewards
