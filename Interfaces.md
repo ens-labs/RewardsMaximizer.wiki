@@ -31,5 +31,12 @@ The Digital Wallet Interface provides users with a visually organized layout to 
 # Crowdsourced Data Page
 - Describe how to interact with crowdsourced submissions and feedback features.
 
-# Search Page
-- Detail how to search for cards, rewards, and deals across vendors and categories.
+## Search Page
+
+**Purpose:** Detail how users can search for cards, rewards, and deals across vendors and categories.
+
+The Search Page allows users to find the best credit card rewards for specific spending categories. 
+
+### Key Features
+- **Search Filters:** Users can select a spending category (e.g., Food, Travel, or Groceries) from a dropdown menu to refine their search.
+- **Result Previews:** Once a search is submitted, users are presented with suggested credit cards that match their selected category, along with brief descriptions of the rewards offered.
