@@ -1,4 +1,4 @@
-**Authors:** Correy Xu
+**Authors:** Correy Xu, Tori Crouthamel
 # Rewards Maximizer User Manual
 
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
@@ -93,18 +93,55 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 **Opening Your Wallet**
 
 1. Accessing the Wallet:
-* Navigate to the main menu or dashboard of the Rewards Maximizer app.
-* Click or tap on the "Wallet" option to open your digital wallet.
-
+    * Navigate to the main menu or dashboard of the Rewards Maximizer app
+    * Click on the "Wallet" option to open your digital wallet
 2. What You’ll See:
-        A list of all the credit cards you have added to your wallet.
-        Each card entry displays:
-            The card name (e.g., “Platinum Rewards Visa”).
-            A brief description of the card (if available).
-            A rating summary based on user reviews.
+    * A list of all the credit cards you have added to your wallet
+    * Each card entry displays:
+        * The card name (e.g., “Platinum Rewards Visa”)
+        * A brief description of the card rewards (if available)
+        * Image of the card icon
 
 ![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
+
+Creating a New Card Entry
+
+    Adding a Card:
+        Click the “Add New Card” button at the top or bottom of the wallet interface.
+    Filling Out Card Details:
+        Enter the following information:
+            Card name.
+            Description (optional).
+            Any additional information like rewards type or annual fees.
+    Saving the Card:
+        Click “Save” or “Add” to store the card in your wallet.
+        The new card will appear in your wallet list immediately.
 ![add_card](https://github.com/user-attachments/assets/23049c20-6b28-4288-b83f-ae9968af8c6d)
+
+Opening a Card
+
+    Selecting a Card:
+        In the Wallet list, click or tap on the card you wish to view.
+    Card Information Page:
+        The app will display detailed information about the card, including:
+            Full description.
+            Current rewards points balance (if linked).
+            Rewards redemption options.
+            Terms and conditions (if available).
+
+Rating a Card (5-Star System)
+
+    Accessing the Rating Option:
+        On the card details page, scroll to the "User Ratings" section.
+    Submitting Your Rating:
+        Use the star interface to select a rating from 1 to 5 stars, where:
+            1 star = Poor
+            5 stars = Excellent
+        Optionally, add a brief comment explaining your rating.
+    Saving Your Rating:
+        Click the “Submit Rating” button.
+        Your rating will contribute to the card’s overall user rating visible in the wallet.
+
 ![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
 
 
