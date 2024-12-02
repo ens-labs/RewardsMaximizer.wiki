@@ -87,6 +87,11 @@ If you receive the error: Username and password do not match, ensure that your u
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
 ## Edit your wallet
+![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
+![add_
+![card_info](https://github.com/user-attachments/assets/6a57ea3c-9e57-4971-8310-48c60a6490ef)
+card](https://github.com/user-attachments/assets/5632146c-059e-4f4d-8c46-57bfc25d3567)
+
 
 ## Search for rewards
 
