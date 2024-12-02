@@ -61,11 +61,11 @@ WebCrawler | A program that systematically   searches web pages for specific   i
 
 4. Enter your username, email, and desired password. Then click register.
 
-If you receive the error: Username already taken, choose a different username.
+    * If you receive the error: Username already taken, choose a different username.
 
-If you receive the error: Email is already registered, you may already have an account.
+    * If you receive the error: Email is already registered, you may already have an account.
 
-If you receive the error: Passwords do not match, clear the password and confirm password fields and try again.
+    * If you receive the error: Passwords do not match, clear the password and confirm password fields and try again.
 
 5. Your account is now registered and you may login using the [login](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#logging-in) process
 
@@ -82,7 +82,7 @@ If you receive the error: Passwords do not match, clear the password and confirm
 
 3. Enter your username and  password. Then click login.
 
-If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
+*    If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
 
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
