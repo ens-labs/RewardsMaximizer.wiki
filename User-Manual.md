@@ -5,7 +5,6 @@ Thank you for choosing our product! We hope your experience with us is filled wi
 Below is a user manual documenting how to use our product. 
 
 
-
 **Authors:** Correy Xu
 ## Table of Contents
 
