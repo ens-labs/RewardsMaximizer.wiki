@@ -138,12 +138,41 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 
 ## Search for rewards
 
+The Search page in Rewards Maximizer allows you to explore credit card and rewards program options based on specific categories. Here's how to navigate and use the search functionality.
+
+**Accessing the Search Page**
+
+1. Select the Search Tab:
+    * From the main menu or dashboard, click on the "Search" tab to open the search interface
+2. Search Page Overview:
+    * The search page features a drop-down menu for category selection and a search button to retrieve results
+    * A results area will populate with matching options after you perform a search
 
 ![search](https://github.com/user-attachments/assets/421a5ba7-36b3-485c-823f-b1602e347506)
 
+**Using the Search Feature**
+
+1. Select a Category:
+    * In the dropdown menu on the search page, choose the category that best matches your interest. Current available categories include:
+        * Food
+        * Travel
+        * Groceries
+    * Click on your chosen category to select it.
 
 <img width="742" alt="search_dropdown" src="https://github.com/user-attachments/assets/9ceb9e1e-a739-44fb-a192-cc3d44105e2a">
 
+2. Performing a Search:
+    * After selecting a category, click or tap the “Search” button
+    * The system will retrieve and display a list of current rewards or credit card options related to the selected category
+
+**Viewing Search Results**
+
+1. Results List:
+    * The search results will show all available options in the selected category. Each result includes:
+        * Reward/Card Name: The title of the reward or card
+        * Description: A short explanation of the reward and how it can be used
+        * Category: The classification (e.g., Food, Travel, Groceries)
+        * Rating: User-generated ratings on a 5-star scale
 
 ## Manage your account
 
