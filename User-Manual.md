@@ -47,7 +47,7 @@ https://rewardsmaxapi-z0nlhhzc.b4a.run/
 
 
 ## Logging in
-**Authors:** Correy Xu, Brendan Hearrell
+**Authors:** Correy Xu, Brendan Hearrell, Daniel Del Río
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
 2. Click on the login button.
@@ -56,6 +56,7 @@ https://rewardsmaxapi-z0nlhhzc.b4a.run/
 
 3. Enter your username and  password. Then click login.
     * If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
+    * If you receive the error: Username does not exist, ensure that your username is correct, verify spelling for case sensitivy or a mispelling mistake and try again.
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
 ## Edit your wallet
