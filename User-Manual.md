@@ -79,7 +79,7 @@ WebCrawler | A program that systematically   searches web pages for specific   i
 
 ## Navigate through your wallet
 
-The Wallet section of Rewards Maximizer helps users manage their credit cards and rewards programs efficiently. This guide explains how to use the Wallet section step by step.
+The Wallet section of Rewards Maximizer helps users manage their credit cards and rewards programs. This guide explains how to use the Wallet section step by step.
 
 **Opening Your Wallet**
 
