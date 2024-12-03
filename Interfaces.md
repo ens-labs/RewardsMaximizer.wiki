@@ -6,8 +6,12 @@ Purpose: Detail the user interface components and navigation to describe the str
 - Describe the main dashboard, navigation, and overview of available features.
 
 # Login/Registration
-- Include instructions and screenshots for user authentication and account management.
-- Include details on password resetting.
+The user can register a new account, login with registered credentials, or reset their forgotten password. 
+
+### Key Features
+- **Account Registration** User can create an account by entering email, desired username, and password.
+- **Login** User can enter registered username and password to login.
+- **Account recovery** User can enter the email address registered to the account and will recieve a recovery email with a link to reset password. 
 
 # User Profile
 The user profile page allows the user to customize their profile image or update their information. It also displays any credit card reviews left by the user. 
@@ -29,7 +33,11 @@ The Digital Wallet Interface provides users with a visually organized layout to 
 - Detail how to navigate and interact with vendor deals and promotions.
 
 # Crowdsourced Data Page
-- Describe how to interact with crowdsourced submissions and feedback features.
+Users can leave feedback on their experiences with credit cards or suggest new reward categories to improve their experience and site functionality. 
+
+### Key Features
+- **Rewards Insights** User can leave positive or negative feedback regarding rewards programs for credit cards. 
+- **Reward Categories** User can leave suggest categories to be added in order to improve their experience. 
 
 # Search Page
 
