@@ -77,7 +77,7 @@ WebCrawler | A program that systematically   searches web pages for specific   i
     * If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
-## Edit your wallet
+## Navigate through your wallet
 
 The Wallet section of Rewards Maximizer helps users manage their credit cards and rewards programs efficiently. This guide explains how to use the Wallet section step by step.
 
