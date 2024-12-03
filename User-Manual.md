@@ -5,7 +5,7 @@ Thank you for choosing our product! We hope your experience with us is filled wi
 Below is a user manual documenting how to use our product. 
 
 
-**Authors:** Correy Xu
+**Authors:** Correy Xu, Tori K. Crouthamel
 ## Table of Contents
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
@@ -19,6 +19,8 @@ Below is a user manual documenting how to use our product.
 [Search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards)
 
 [Manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
+
+[Submitting Feedback or Data](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#submitting_feedback_data)
 
 **Authors:** Correy Xu
 ## Getting Started
@@ -49,7 +51,7 @@ Below is a user manual documenting how to use our product.
     * If you receive the error: Username and password do not match, ensure that your username is correct, clear the password field and try again.
 4. You will now be directed to the home page, where you can [edit your wallet](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#edit-your-wallet), [search for rewards](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#search-for-rewards), or [manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
-## Navigate through your wallet
+## Edit your wallet
 
 **Authors:** Tori K. Crouthamel
 
@@ -199,4 +201,4 @@ The "Profile" section of Rewards Maximizer helps you customize your profile, upd
         * Description: [Your review text]
         * Rating: [★ ★ ★ ★ ★] (number of stars).
 
-**Submitting Feedback or Data
+## Submitting Feedback or Data
