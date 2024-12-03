@@ -1,13 +1,17 @@
-**Authors:** Correy Xu, Tori K. Crouthamel, Brendan Hearrell
+**Authors:** Correy Xu, Tori K. Crouthamel, Brendan Hearrell, Daniel Del Río
 # Rewards Maximizer User Manual
 
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
 Below is a user manual documenting how to use our product. 
 
+If utilizing the local hosted product, use the following URL: 
+http://localhost:4200/
 
+If utilizing online hosted product, use the following URL:
+https://rewardsmaxapi-z0nlhhzc.b4a.run/
 
 ## Table of Contents
-**Authors:** Correy Xu, Tori K. Crouthamel
+**Authors:** Correy Xu, Tori K. Crouthamel, Daniel Del Río
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
 
