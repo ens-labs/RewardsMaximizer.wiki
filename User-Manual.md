@@ -8,6 +8,7 @@ Below is a user manual documenting how to use our product.
 
 ## Table of Contents
 **Authors:** Correy Xu, Tori K. Crouthamel
+
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#getting-started)
