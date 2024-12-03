@@ -13,7 +13,7 @@ https://rewardsmaxapi-z0nlhhzc.b4a.run/
 ## Table of Contents
 **Authors:** Correy Xu, Tori K. Crouthamel
 
-[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
+[Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/Glossary)
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#getting-started)
 
