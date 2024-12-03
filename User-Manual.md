@@ -5,9 +5,9 @@ Thank you for choosing our product! We hope your experience with us is filled wi
 Below is a user manual documenting how to use our product. 
 
 
-**Authors:** Correy Xu, Tori K. Crouthamel
-## Table of Contents
 
+## Table of Contents
+**Authors:** Correy Xu, Tori K. Crouthamel
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
 
 [Getting Started](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#getting-started)
@@ -22,8 +22,9 @@ Below is a user manual documenting how to use our product.
 
 [Submitting Feedback or Data](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#submitting_feedback_data)
 
-**Authors:** Correy Xu
+
 ## Getting Started
+**Authors:** Correy Xu
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
 2. Click on the login button.
@@ -39,8 +40,9 @@ Below is a user manual documenting how to use our product.
 
 
 
-**Authors:** Correy Xu, Brendan Hearrell
+
 ## Logging in
+**Authors:** Correy Xu, Brendan Hearrell
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
 2. Click on the login button.
