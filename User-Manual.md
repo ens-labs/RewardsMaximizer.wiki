@@ -1,4 +1,4 @@
-**Authors:** Correy Xu, Tori K. Crouthamel
+**Authors:** Correy Xu, Tori K. Crouthamel, Brendan Hearrell
 # Rewards Maximizer User Manual
 
 Thank you for choosing our product! We hope your experience with us is filled with plentiful and easy rewards!
@@ -65,7 +65,7 @@ WebCrawler | A program that systematically   searches web pages for specific   i
 
 
 
-**Authors:** Correy Xu
+**Authors:** Correy Xu, Brendan Hearrell
 ## Logging in
 
 1. Navigate to Rewards Maximizer URL in a browser of your choice.
