@@ -51,6 +51,8 @@ Below is a user manual documenting how to use our product.
 
 ## Navigate through your wallet
 
+**Authors:** Tori K. Crouthamel
+
 The Wallet section of Rewards Maximizer helps users manage their credit cards and rewards programs. This guide explains how to use the Wallet section step by step.
 
 **Opening Your Wallet**
@@ -110,6 +112,8 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 
 ## Search for rewards
 
+**Authors:** Tori K. Crouthamel
+
 The Search page in Rewards Maximizer allows you to explore credit card and rewards program options based on specific categories. Here's how to navigate and use the search functionality.
 
 **Accessing the Search Page**
@@ -147,6 +151,8 @@ The Search page in Rewards Maximizer allows you to explore credit card and rewar
         * Rating: User-generated ratings on a 5-star scale
 
 ## Manage your account
+
+**Authors:** Tori K. Crouthamel
 
 The "Profile" section of Rewards Maximizer helps you customize your profile, update security settings, and review your activity. Follow these steps to manage your account.
 
