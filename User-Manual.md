@@ -21,33 +21,6 @@ Below is a user manual documenting how to use our product.
 
 [Manage your account](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#manage-your-account)
 
-
-
-**Authors:** Correy Xu
-## Glossary
-
-<html><body>
-
-
-Term | Definition
--- | --
-Application Programming Interface   (API) | A software intermediary that allows   two applications to talk to   each other. APIs are an accessible way to extract   and share data   within and across organizations.
-CSS (Cascading    Style Sheets) | A stylesheet language used to create   web pages. It describes how   HTML elements are to be displayed on screen,   paper, or in other media.
-Graphical User Interface (GUI) | A form of user interface that allows   users to interact with   electronic devices through graphical icons and audio   indicators   instead of text-based interfaces, typed command labels, or text     navigation.
-Git | A version control system that tracks   changes in a set of source   files. It is designed for coordinating work among   programmers, but it   can be used to track changes in any set of files.
-GitHub | A platform for software development   and version control using Git.   It provides tools for collaboration, code   review, and project   management.
-HTML (Hypertext Markup Language) | The standard markup language used to   create web pages. It   describes the structure of a web page and is used to   embed text,   images, videos, and other media.
-JavaScript | A programming language used to   create dynamic content on web   pages. It allows for the implementation of   complex features such as   interactive forms, animations, and other elements   that enhance user   experience.
-Rewards/Loyalty Program | A program offered by one vendor to   entice customers to return, usually offering discounts or free products as   incentives.
-Rewards Credit    Card | Credit cards that offer you some   type of reward, typically cash   back, points, or travel miles, for every   dollar a customer spends.   These rewards can be redeemed for various benefits.
-WebCrawler | A program that systematically   searches web pages for specific   information. It is often used by search   engines to index content from   across the internet.
-
-<!--EndFragment-->
-</body>
-</html>
-
-
-
 **Authors:** Correy Xu
 ## Getting Started
 
