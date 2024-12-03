@@ -122,7 +122,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
         * Card color
         * 1-5 star rating
 
-**Rating a Card (5-Star System)**
+**Rating a Card (5-Star System [★ ★ ★ ★ ★])**
 
 1. Accessing the Rating Option:
     * On the card details page
@@ -137,6 +137,13 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 ![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
 
 ## Search for rewards
+
+
+![search](https://github.com/user-attachments/assets/421a5ba7-36b3-485c-823f-b1602e347506)
+
+
+<img width="742" alt="search_dropdown" src="https://github.com/user-attachments/assets/9ceb9e1e-a739-44fb-a192-cc3d44105e2a">
+
 
 ## Manage your account
 
