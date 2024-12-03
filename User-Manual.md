@@ -130,6 +130,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
     * Use the star interface to select a rating from 1 to 5 stars, where:
         * 1 star = Poor
         * 5 stars = Excellent
+        * Rating: [★ ★ ★ ★ ★] (number of stars).
 3. Saving Your Rating:
     * When the star is selected the rating is saved-Your rating will contribute to the card’s overall user rating visible in the wallet and other card/reward recommendations
 
