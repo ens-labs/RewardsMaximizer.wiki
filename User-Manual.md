@@ -138,3 +138,48 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 ## Search for rewards
 
 ## Manage your account
+
+The "Profile" section of Rewards Maximizer helps you customize your profile, update security settings, and review your activity. Follow these steps to manage your account.
+
+**Accessing Your Profile**
+
+1. Go to the Profile Tab:
+    * From the main menu, click or tap on the "Profile" tab to access your account management page.
+
+![profile](https://github.com/user-attachments/assets/393b389a-7191-411c-9008-878a6ca34d14)
+
+2. Profile Overview:
+        The profile section displays your current username, email, and location, along with options to update these details.
+        Below the profile information, you’ll find access to your latest reviews and security settings.
+
+**Updating Your Profile**
+
+1. Changing Username, Email, or Location:
+    * In the profile section, locate the fields for:
+        * Username – Update your display name visible to other users
+        * Email – Change the email address associated with your account
+        * Location – Adjust your saved location for personalized suggestions
+        * Edit any of these fields as needed
+
+**Adjusting Security Settings**
+
+1. Accessing Security Settings:
+    * Below the profile fields, click or tap the “Security Settings” button
+    * Changing Your Password:
+        * Enter your current password to authenticate the change
+        * Input a new password
+        * Click “Save” to update your password-A confirmation message will appear if successful
+
+**Viewing Your Latest Review**
+
+1. Recent Review Overview:
+    * Below the security settings, you’ll see your most recent review displayed.
+    * Each review entry includes:
+        * Title: A brief headline summarizing the review
+        * Description: A detailed explanation of your thoughts or feedback
+        * Star Rating: The rating you gave, displayed as a 1 to 5-star value
+2. How It’s Displayed:
+    * Your latest review will be shown as:
+        * [Review Title]
+        * Description: [Your review text]
+        * Rating: [★ ★ ★ ★ ★] (number of stars).
