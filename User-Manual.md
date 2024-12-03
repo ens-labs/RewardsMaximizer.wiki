@@ -11,7 +11,7 @@ If utilizing online hosted product, use the following URL:
 https://rewardsmaxapi-z0nlhhzc.b4a.run/
 
 ## Table of Contents
-**Authors:** Correy Xu, Tori K. Crouthamel, Daniel Del Río
+**Authors:** Correy Xu, Tori K. Crouthamel
 
 [Glossary of Terms](https://github.com/ens-labs/RewardsMaximizer/wiki/User-Manual#glossary)
 
