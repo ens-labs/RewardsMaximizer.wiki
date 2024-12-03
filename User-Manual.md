@@ -199,4 +199,4 @@ The "Profile" section of Rewards Maximizer helps you customize your profile, upd
         * Description: [Your review text]
         * Rating: [★ ★ ★ ★ ★] (number of stars).
 
-##Submitting Feedback or Data
+**Submitting Feedback or Data
