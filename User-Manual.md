@@ -118,7 +118,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 3. Saving Your Rating:
     * When the star is selected the rating is saved-Your rating will contribute to the card’s overall user rating visible in the wallet and other card/reward recommendations
 
-![card_info](https://github.com/user-attachments/assets/5441cd2e-c6bb-45a2-85a9-3752a61881af)
+![card_view](https://github.com/user-attachments/assets/09ce5714-4a7f-45f6-a6a8-e1a17299b0ac)
 
 ## Search for rewards
 
