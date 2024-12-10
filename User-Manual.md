@@ -92,7 +92,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 3. Saving the Card:
     * Click “Add Card” to store the card in your wallet-The new card will appear in your wallet list immediately
 
-![add_card](https://github.com/user-attachments/assets/23049c20-6b28-4288-b83f-ae9968af8c6d)
+![new_card](https://github.com/user-attachments/assets/bf97dd8e-9a65-4d51-bab7-9ec523723fef)
 
 **Opening a Card**
 
