@@ -77,7 +77,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
         * A brief description of the card rewards (if available)
         * Image of the card icon
 
-![updated_wallet](https://github.com/user-attachments assets/7e1e90ac-7bfb-4ef6-88c9-38ad47d77e88)
+![updated_wallet](https://github.com/user-attachments/assets/def9f3ab-ab0a-4b22-bb6b-f729bc356d0d)
 
 **Creating a New Card Entry**
 
