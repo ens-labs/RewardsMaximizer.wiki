@@ -77,7 +77,7 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
         * A brief description of the card rewards (if available)
         * Image of the card icon
 
-![wallet](https://github.com/user-attachments/assets/69fb8c12-c56c-48cf-80d6-b339d6eb9344)
+![updated_wallet](https://github.com/user-attachments assets/7e1e90ac-7bfb-4ef6-88c9-38ad47d77e88)
 
 **Creating a New Card Entry**
 
@@ -86,9 +86,9 @@ The Wallet section of Rewards Maximizer helps users manage their credit cards an
 2. Filling Out Card Details:
     * Enter the following information:
         * Card name
-        * Description of benefits(optional)
-        * Icon choice category
-        * Card color
+        * Description of benefits
+        * Category
+        * Icon Card color
 3. Saving the Card:
     * Click “Add Card” to store the card in your wallet-The new card will appear in your wallet list immediately
 
@@ -140,9 +140,13 @@ The Search page in Rewards Maximizer allows you to explore credit card and rewar
 
 1. Select a Category:
     * In the dropdown menu on the search page, choose the category that best matches your interest. Current available categories include:
-        * Food
         * Travel
         * Groceries
+        * Shopping
+        * Other
+        * Fuel
+        * Cash back
+        * Dinning
     * Click on your chosen category to select it.
 
 <img width="742" alt="search_dropdown" src="https://github.com/user-attachments/assets/9ceb9e1e-a739-44fb-a192-cc3d44105e2a">
